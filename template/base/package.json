@@ -12,7 +12,7 @@
     "node": "~0.6.6"
   },
   "scripts": {
-    "start": "brunch watch --server"
+    "start": "node init && brunch watch --server"
   },
   "dependencies": {
     "brunch-extensions": "0.1.0"
