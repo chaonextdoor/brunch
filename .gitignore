@@ -5,3 +5,4 @@ lib/
 docs/_build
 
 template/base/.gitignore
+config.bat
